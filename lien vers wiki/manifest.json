@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Lien vers dictionnaire",
+  "version": "1.0",
+  "description": "Cherche le mot sélectionné dans un dictionnaire en ligne.",
+  "permissions": ["contextMenus", "tabs"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_action": {
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "48": "icon.png"
+  }
+}

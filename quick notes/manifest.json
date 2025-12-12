@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Notes",
+  "version": "1.0",
+  "description": "A simple note-taking popup using local storage.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Quick Notes"
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "48": "icon.png"
+  }
+}

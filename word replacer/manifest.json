@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Word Replacer",
+  "version": "1.0",
+  "description": "Replaces specific words on every page.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["config.js", "content.js"]
+    }
+  ],
+  "permissions": [],
+  "icons": {
+    "48": "icon.png"
+  }
+}
