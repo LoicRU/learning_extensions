@@ -31,7 +31,7 @@ A simple tracker that measures how long the user spends on each visited website.
 
 ### 5. 🔒 Secure password generator
 
-a simple secure password generator
+A simple secure password generator.
 
 ### 6. 🗒️ Quick Note-Taking  
 
@@ -39,7 +39,7 @@ An extension that allows you to quickly jot down notes and save them for later.
 
 ### 7. 🔄️ Word replacement  
  
-A fun extension to replace certain words with others  
+A fun extension to replace certain words with others.  
 
 ---
 
